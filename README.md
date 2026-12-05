@@ -25,7 +25,7 @@
 
 ```txt
 const joaoPaulo = {
-    idade: 19,
+    idade: 20,
     formação: "Ciência da Computação (4º período)",
     foco atual: ["lógica de programação", "estrutura de dados", "desenvolvimento web"],
     objetivo: "transformar programação em fonte de renda",
